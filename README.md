@@ -1,6 +1,6 @@
 # Arulco-Revisited-2026
 An update for the Jagged Alliance 2 1.13 mod Arulco Revisited by JAsmine and Beka. 
-The mod has been patched to work with the latest 1.13 release but there's a lot of testing to be done.
+The mod has been patched to work with the latest 1.13 release, please report any bug found.
 
 link to the original version thread:
 https://thepit.ja-galaxy-forum.com/index.php?t=msg&th=19441&start=0&
@@ -16,3 +16,7 @@ VFS_CONFIG_INI = vfs_config.AR.ini
 -add a ";" before this line:
 
 VFS_CONFIG_INI = vfs_config.JA2113.ini
+
+KNOWN ISSUES:
+- sometimes unloading looted guns will produce wrong items such as heads
+- the "hunt down or help Angel and Maria flee Arulco" quest (introduced by 1.13) has been disabled because I can't be arsed to fix it
