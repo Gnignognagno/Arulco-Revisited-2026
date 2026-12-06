@@ -18,5 +18,5 @@ VFS_CONFIG_INI = vfs_config.AR.ini
 VFS_CONFIG_INI = vfs_config.JA2113.ini
 
 KNOWN ISSUES:
-- sometimes unloading looted guns will produce wrong items such as heads
+- sometimes unloading guns looted from sectors will produce wrong items such as heads
 - the "hunt down or help Angel and Maria flee Arulco" quest (introduced by 1.13) has been disabled because I can't be arsed to fix it
