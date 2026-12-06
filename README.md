@@ -1,6 +1,6 @@
 # Arulco-Revisited-2026
 An update for the Jagged Alliance 2 1.13 mod Arulco Revisited by JAsmine and Beka. 
-The mod has been patched to work with the latest 1.13 release, please report any bug found.
+The mod has been patched to work with the V6 1.13 release (https://github.com/1dot13/source/releases#release-v6), please report any bug found.
 
 link to the original version thread:
 https://thepit.ja-galaxy-forum.com/index.php?t=msg&th=19441&start=0&
