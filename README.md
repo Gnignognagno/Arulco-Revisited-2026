@@ -5,6 +5,11 @@ The mod has been patched to work with the V6 1.13 release (https://github.com/1d
 link to the original version thread:
 https://thepit.ja-galaxy-forum.com/index.php?t=msg&th=19441&start=0&
 
+Included are AR variants with items mods
+AR-AIM uses the AIMNAS items from https://github.com/tais/aimnas-items/
+AR-SDO uses the Stock Data Overhaul from https://github.com/LatZee/SDO 
+AR-SDO is an early realease and needs more testing
+
 HOW TO INSTALL:
 
 -paste files to folder with JA2 1.13 installed
@@ -20,3 +25,4 @@ VFS_CONFIG_INI = vfs_config.JA2113.ini
 KNOWN ISSUES:
 - sometimes unloading guns looted from sectors will produce wrong items such as heads
 - the "hunt down or help Angel and Maria flee Arulco" quest (introduced by 1.13) has been disabled because I can't be arsed to fix it
+- AR-AIM has some placeholder items here and there
