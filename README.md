@@ -8,7 +8,7 @@ https://thepit.ja-galaxy-forum.com/index.php?t=msg&th=19441&start=0&
 Included are AR variants with items mods
 AR-AIM uses the AIMNAS items from https://github.com/tais/aimnas-items/
 AR-SDO uses the Stock Data Overhaul from https://github.com/LatZee/SDO 
-AR-SDO is an early realease and needs more testing
+AR-SDO is an early release and needs more testing
 
 HOW TO INSTALL:
 
